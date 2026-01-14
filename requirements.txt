@@ -1,0 +1,6 @@
+pandas
+sqlalchemy
+psycopg2
+scikit-learn
+matplotlib
+seaborn
